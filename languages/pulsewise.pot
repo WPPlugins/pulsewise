@@ -1,0 +1,134 @@
+# Copyright (C) 2026 Reloaded Plugins
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-08T20:37:56+00:00\n"
+"Project-Id-Version: Pulsewise – Heartbeat API Control 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pulsewise\n"
+"X-Domain: pulsewise\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: pulsewise.php:3
+msgid "Pulsewise – Heartbeat API Control"
+msgstr ""
+
+#. Description of the plugin
+#: pulsewise.php:4
+msgid "Slow down or turn off the WordPress Heartbeat API separately on the dashboard, in the post editor and on the front end. Imports your Heartbeat Control settings."
+msgstr ""
+
+#. Author of the plugin
+#: pulsewise.php:8
+msgid "Reloaded Plugins"
+msgstr ""
+
+#: includes/class-admin.php:66
+#: includes/class-admin.php:67
+#: includes/class-admin.php:106
+msgid "Pulsewise"
+msgstr ""
+
+#: includes/class-admin.php:93
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:121
+msgid "Your Heartbeat Control settings were imported. Check them below, then deactivate Heartbeat Control."
+msgstr ""
+
+#: includes/class-admin.php:126
+msgid "Heartbeat Control is still active. Both plugins change Heartbeat, which gives unpredictable results."
+msgstr ""
+
+#: includes/class-admin.php:128
+msgid "Deactivate it on the Plugins screen."
+msgstr ""
+
+#: includes/class-admin.php:134
+msgid "Heartbeat calls avoided over the last 7 days"
+msgstr ""
+
+#: includes/class-admin.php:135
+msgid "Estimated on this site from the time your slowed or turned-off screens stay open, compared with the WordPress default of one call every 60 seconds. Nothing leaves your site."
+msgstr ""
+
+#: includes/class-admin.php:140
+msgid "Where Heartbeat runs"
+msgstr ""
+
+#: includes/class-admin.php:141
+msgid "By default, WordPress sends one request every 60 seconds from each open tab. Choose what happens in each part of your site."
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "One call every"
+msgstr ""
+
+#: includes/class-admin.php:166
+msgid "seconds (15 to 300)"
+msgstr ""
+
+#: includes/class-admin.php:170
+#: includes/class-admin.php:219
+msgid "WordPress default: 60 requests per hour for each open tab."
+msgstr ""
+
+#. translators: %s: requests per hour.
+#: includes/class-admin.php:171
+#: includes/class-admin.php:215
+#, php-format
+msgid "%s requests per hour for each open tab, instead of 60."
+msgstr ""
+
+#. translators: %s: requests per hour.
+#: includes/class-admin.php:172
+#: includes/class-admin.php:210
+msgid "No requests at all."
+msgstr ""
+
+#: includes/class-admin.php:196
+msgid "Leave as is"
+msgstr ""
+
+#: includes/class-admin.php:197
+msgid "Slow down"
+msgstr ""
+
+#: includes/class-admin.php:198
+msgid "Turn off"
+msgstr ""
+
+#: includes/class-admin.php:230
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-admin.php:232
+msgid "Every admin screen except the post editor."
+msgstr ""
+
+#: includes/class-admin.php:235
+msgid "Post editor"
+msgstr ""
+
+#: includes/class-admin.php:237
+msgid "Editing a post or a page. Heartbeat warns you when someone else edits the same post and keeps your session alive."
+msgstr ""
+
+#: includes/class-admin.php:238
+msgid "Turned off, nobody is warned when two people edit the same post. If several people write on this site, slow it down instead."
+msgstr ""
+
+#: includes/class-admin.php:241
+msgid "Front end"
+msgstr ""
+
+#: includes/class-admin.php:243
+msgid "Your public site. Heartbeat runs there only when a theme or a plugin asks for it."
+msgstr ""

@@ -1,0 +1,189 @@
+/* Pulsewise — settings page only. */
+
+.hbcr-wrap .notice.inline {
+	margin: 16px 0 0;
+}
+
+.hbcr-counter {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	column-gap: 20px;
+	align-items: center;
+	margin: 20px 0 8px;
+	padding: 16px 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	max-width: 1060px;
+}
+
+.hbcr-counter-number {
+	grid-row: span 2;
+	margin: 0;
+	font-size: 2.75em;
+	font-weight: 600;
+	line-height: 1;
+	font-variant-numeric: tabular-nums;
+	color: #1d2327;
+}
+
+.hbcr-counter-label {
+	margin: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.hbcr-counter .description {
+	margin: 2px 0 0;
+}
+
+@media (max-width: 600px) {
+	.hbcr-counter {
+		grid-template-columns: 1fr;
+	}
+
+	.hbcr-counter-number {
+		grid-row: auto;
+		margin-bottom: 6px;
+	}
+}
+
+/* Zones. */
+.hbcr-section-title {
+	margin: 28px 0 4px;
+}
+
+.hbcr-section-intro {
+	margin: 0 0 16px;
+	max-width: 760px;
+	color: #50575e;
+}
+
+.hbcr-zones {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 16px;
+	max-width: 1100px;
+}
+
+.hbcr-zone {
+	min-width: 0;
+	margin: 0;
+	padding: 16px 18px 18px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.hbcr-zone[data-mode="slow"],
+.hbcr-zone[data-mode="off"] {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* Floated so the legend sits inside the card instead of on its border. */
+.hbcr-zone-title {
+	float: left;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.hbcr-zone-title .dashicons {
+	color: #50575e;
+}
+
+.hbcr-zone-desc {
+	clear: both;
+	margin: 6px 0 14px;
+	color: #50575e;
+}
+
+/* Segmented control built on real radio buttons. */
+.hbcr-seg {
+	display: flex;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.hbcr-seg-input {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+}
+
+.hbcr-seg-label {
+	flex: 1 1 0;
+	padding: 7px 8px;
+	text-align: center;
+	cursor: pointer;
+	background: #fff;
+	color: #1d2327;
+	line-height: 1.3;
+}
+
+.hbcr-seg-label + .hbcr-seg-input + .hbcr-seg-label {
+	border-left: 1px solid #8c8f94;
+}
+
+.hbcr-seg-label:hover {
+	background: #f0f6fc;
+}
+
+.hbcr-seg-input:checked + .hbcr-seg-label {
+	background: #2271b1;
+	color: #fff;
+	font-weight: 600;
+}
+
+.hbcr-seg-input:focus-visible + .hbcr-seg-label {
+	outline: 2px solid #2271b1;
+	outline-offset: -4px;
+	box-shadow: inset 0 0 0 3px #fff;
+}
+
+.hbcr-interval {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin-top: 14px;
+}
+
+.hbcr-interval input[type="number"] {
+	width: 5em;
+	margin: 0;
+}
+
+.hbcr-effect {
+	margin: 12px 0 0;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.hbcr-warn {
+	display: flex;
+	gap: 6px;
+	margin: 10px 0 0;
+	padding: 8px 10px;
+	background: #fcf9e8;
+	border-radius: 4px;
+	color: #3c3404;
+}
+
+.hbcr-warn .dashicons {
+	flex: none;
+	color: #996800;
+}
+
+/* With JS: show the interval only for "Slow down", the warning only for "Turn off". */
+.hbcr-js .hbcr-zone:not([data-mode="slow"]) [data-show="slow"],
+.hbcr-js .hbcr-zone:not([data-mode="off"]) [data-show="off"] {
+	display: none;
+}
